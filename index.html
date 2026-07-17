@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>분리수거 인증 시스템</title>
+    
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+      // 제공해주신 퍼블릭 키로 초기화
+      emailjs.init({
+        publicKey: "h7zjwiwCJWoFASNbs", 
+      });
+    </script>
+</head>
+<body>
+    <h2>♻️ 우리반 분리수거 현황판</h2>
+    <p>보내주신 디자인에 맞게 버튼과 UI가 배치되는 구역입니다.</p>
+    
+    <button id="btn-general" onclick="toggleCheck('general')">일반 쓰레기 완료</button>
+    <button id="btn-recycle" onclick="toggleCheck('recycle')">재활용 품목 완료</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
